@@ -1,0 +1,139 @@
+USER MANUAL
+
+What This Program Does.
+-This program helps you figure out how to solve a Sudoku puzzle.
+-It can show you what numbers might go in each empty cell.
+
+HOW TO START
+When you open the program, it will ask:
+
+   TEXT:
+ 1.Use sample puzzle
+ 2.Enter my own puzzle
+   
+-If you want to use the pre-made sample puzzle, choose `1`
+-If you want to make your own puzzle, choose `2`
+
+If You Enter Your Own Puzzle
+
+For each row, type 9 numbers.
+
+Use '0' for cells that are empty.
+
+Example:
+
+    TEXT:
+0 0 1 0 0 0 0 0 6
+
+
+Keep doing this until Row A to Row I is done.
+
+ How to Choose a Cell
+
+The board uses:
+
+- Numbers `1` to `9` for columns
+- Letters `A` to `I` for rows
+
+Examples:
+
+- 'B2' means Row B, Column 2
+- `H1' means Row H, Column 1
+- `F2' means Row F, Column 2
+
+
+  MENU OPTIONS
+
+Option 1: Provide this cell an answer
+
+If you want to put a number in an empty cell, use this.
+
+Steps:
+1.  Type "1."
+2.  Type in the address of the cell, like "G8."
+3.  First, the program will show the hints.
+4.  Type in your answer, which should be between 1 and 9.
+5.  The board will update if the answer is correct.
+
+ Option 2: Check another cell
+
+Use this if you only want to see the possible answers.
+Steps:
+1.  Type "2."
+2.  Type in the address of the cell, like "G8."
+3.  The hint arrays will be shown by the program.
+
+This option does not change the board.F
+
+
+ Option 3: Reset the Puzzle
+If you want to go back to the first puzzle, use this.
+Steps:
+1. Type `3`.
+2. The board will reset.
+
+
+ Option 4: Exit the application
+If you want to close the program use this,
+
+Steps:
+
+1. Type `4`.
+2. program will end.
+
+
+ How to Read the Hints
+Four hint arrays will appear when you check a cell:
+  text//
+1. Column Hints []
+2. Row Hints []
+3. Box Hints []
+4. Consolidated Hints []
+ 
+  -Column Hints
+These are the numbers that are still missing from the column of the cell.
+
+  -Row Hints
+These are the numbers that are still missing from the row of cells.
+
+  -Box Hints
+These are the numerals that are still missing from the 3x3 box of the cell.
+
+  -Consolidated Hints
+  these are the best possible answers options in the cell.
+
+The program only accepts an answer if it is inside the Consolidated Hints.
+
+Example:
+
+    text
+4. Consolidated Hints : [4, 5, 3]
+
+
+This means the possible answers are `4`, `5`, or `3`.
+
+ Simple Example
+
+If you want to check cell `B4`:
+
+    text
+Choose option: 2
+Enter cell address: B4
+
+
+If the program shows:
+
+text
+4. Consolidated Hints : [4, 5, 3]
+
+
+Then valid answers for `B4` are:
+
+    text
+4, 5, or, 3
+
+
+  Important Reminder
+Fixed cells cannot be edited.
+
+Numbers that were already included in the original puzzle are known as fixed cells.
